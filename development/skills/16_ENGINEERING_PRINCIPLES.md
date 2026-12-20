@@ -6,11 +6,11 @@
 
 1. Server policy beats client behavior.
    Reason: UI controls can be bypassed; direct API access or modified clients can still reach a route.
-   Evidence: role levels and security requirements in capsicum-specs/business-logic-v1.0.md.
+   Evidence: role levels and security requirements in capsicum-specs/analysis/business-logic-v1.0.md.
 
 2. Minimize data before minimizing endpoints.
    Reason: unnecessary personal or location data creates retention, breach, and re-identification exposure.
-   Evidence: required privacy-by-design layer in capsicum-specs/business-logic-v1.0.md.
+   Evidence: required privacy-by-design layer in capsicum-specs/analysis/business-logic-v1.0.md.
 
 3. Keep mirrored sets synchronized.
    Reason: role lists, feature access, routes, schemas, and clients drift quickly when changed independently.

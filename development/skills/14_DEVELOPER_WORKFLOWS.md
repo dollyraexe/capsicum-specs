@@ -5,7 +5,7 @@
 **Confidence note:** Verified for specification work; component setup is blocked by missing manifests.
 
 ## Edit specifications
-1. Read the relevant business logic in capsicum-specs/business-logic-v1.0.md.
+1. Read the relevant business logic in capsicum-specs/analysis/business-logic-v1.0.md.
 2. Update every lockstep requirement described in 04.
 3. Verify filenames and role names against the current source.
 4. Run Markdown and link checks available in the future toolchain.

@@ -22,5 +22,5 @@
    - Miss -> a field survives beyond consent or policy.
 
 5. Git rules
-   - Update capsicum-specs/git-guidelines.md and existing scoped practice together.
+   - Update capsicum-specs/development/git-guidelines.md and existing scoped practice together.
    - Miss -> commit formats diverge across repositories.

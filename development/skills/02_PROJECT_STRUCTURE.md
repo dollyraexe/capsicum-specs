@@ -8,7 +8,14 @@
 capsicum-api/      Empty placeholder for back-end implementation
 capsicum-android/  Empty placeholder for Android implementation
 capsicum-web/      Empty placeholder for Web implementation
-capsicum-specs/    Business logic, research, git rules, and skills
+capsicum-specs/
+  planning/        MVP scope and research
+  analysis/        Business logic and use cases
+  design/          Architecture, schema, API, UI/UX, and security
+  development/     Migrations, guides, git rules, and skills
+  deployment/      Environments and releases
+  testing/         Test cases and audits
+  maintenance/     Handoff and glossary
 ```
 
 | Change | Place |

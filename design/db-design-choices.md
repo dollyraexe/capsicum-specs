@@ -358,9 +358,9 @@ history. Keep forward migrations and full snapshots as separate, immutable files
 
 | Artifact | Filename | Version change | Purpose |
 |---|---|---|---|
-| Initial/full server schema snapshot | `db-schema/v1.0.0.sql` | Initial snapshot | Complete, idempotent schema baseline for a fresh Supabase PostgreSQL database. |
-| Forward migration | `db-schema/migrations/v1.0.1.sql`, then `v1.0.2.sql`, etc. | Increment the patch component for each developer/AI-authored schema change | Apply a small, additive, idempotent change to an existing database; apply migrations in version order. |
-| Refreshed full snapshot | `db-schema/v1.1.0.sql`, then `v1.2.0.sql`, etc. | Increment the minor component for each developer-exported Supabase snapshot; reset patch to `0` | Record the complete current server schema as exported from Supabase. It is a snapshot, not a forward migration. |
+| Initial/full server schema snapshot | `design/db-schema/v1.0.0.sql` | Initial snapshot | Complete, idempotent schema baseline for a fresh Supabase PostgreSQL database. |
+| Forward migration | `design/db-schema/migrations/v1.0.1.sql`, then `v1.0.2.sql`, etc. | Increment the patch component for each developer/AI-authored schema change | Apply a small, additive, idempotent change to an existing database; apply migrations in version order. |
+| Refreshed full snapshot | `design/db-schema/v1.1.0.sql`, then `v1.2.0.sql`, etc. | Increment the minor component for each developer-exported Supabase snapshot; reset patch to `0` | Record the complete current server schema as exported from Supabase. It is a snapshot, not a forward migration. |
 
 For example, after `v1.0.0.sql`, schema changes are shipped as `v1.0.1.sql` and
 `v1.0.2.sql`. When a developer later exports the complete schema from Supabase, save that
