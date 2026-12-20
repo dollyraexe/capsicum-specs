@@ -1,28 +1,46 @@
-You are a research assistant doing environmental scanning (sense making) for this study.
+# Sense Making
 
-Read the latest business-logic file in `analysis/`.
+TITLE: Development of an Android and Web-based offline-first community health record and referral-support tool using Flutter, React, and Supabase/PostgreSQL for Barangay Health Workers serving geographically isolated and disadvantaged areas in the Philippines.
+TEAM: Fructose
+PERIOD: 2627S1 (2026-08-10 to 2026-12-21)
 
-SOURCES
-- Verify each cited work against the publisher's page or a database and correct authors, year, title, venue, volume, issue, pages and DOI/URL. Find missing reference entries. Use "n.d." if no date exists. Drop any finding whose source you cannot verify.
-- Search the internet for credible, citable sources (peer-reviewed journals, government or intergovernmental reports, books) on the study's focal issue until every factor has at least 3.
-- Never invent a source or finding. Never pad with weak sources to meet the minimum.
+## Key Findings
 
-FACTORS (use exactly one per key finding, spelled exactly as listed): Social, Technological, Economic, Environmental, Political, Legal, Ethical
-
-CRITERIA (whole number 1 to 5, scored independently, no total):
-- Impact: Could the key finding highly disrupt or reshape the proposed solution?
-- Relevance: How likely is the key finding directly tied to the proposed solution?
-- Uncertainty: Is there a high negative confidence on the direction of the key finding?
-- Urgency: Does delayed response poses significant risks?
-
-RULES
-1. Give at least 2 key findings for each of the 7 factors (14 or more in total). A factor may have more.
-2. Key Finding: a concise paraphrase of what the source says, one sentence of at most 256 characters, in your own words. No quotes, no opinion, no study plans or methods.
-3. APA Reference: the full APA 7th edition reference-list entry for the source of that finding, at most 256 characters.
-4. Wrap Key Finding and APA Reference in double quotes, and double any quote inside them ("").
-5. Output only the CSV in a single code block, header first. Nothing before or after it.
-
-OUTPUT (CSV)
-Factor,Key Finding,APA Reference,Impact,Relevance,Uncertainty,Urgency
-
-Save file in `*-specs/planning/sense-making.csv`
+```csv
+Factor,Key Finding,APA Reference,Relevance,Impact,Uncertainty,Urgency
+Social,"The UHC Act calls for health literacy, healthy living conditions, and protection from health hazards through an integrated approach.","Republic Act No. 11223. (2019). Universal Health Care Act. https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",5,4,2,4
+Social,"Rural Filipino participants valued diabetes education that used visuals and local language.","Candelario, C. M. C., & Castillo, E. C. (2026). ""With a guide I have control"": Rural Filipinos' perceptions of a diabetes learning module on regimen adherence. Acta Medica Philippina, 60(3), 27-38. https://doi.org/10.47895/amp.vi0.12268",5,4,3,4
+Social,"Participants described family support as a motivation for better self-discipline and health practices.","Candelario, C. M. C., & Castillo, E. C. (2026). ""With a guide I have control"": Rural Filipinos' perceptions of a diabetes learning module on regimen adherence. Acta Medica Philippina, 60(3), 27-38. https://doi.org/10.47895/amp.vi0.12268",4,3,3,3
+Social,"Philippine law places BHWs at the primary-care front line and emphasizes participatory education, training, community building, and organizing.","Republic Act No. 7883. (1995). Barangay Health Workers' Benefits and Incentives Act of 1995. https://lawphil.net/statutes/repacts/ra1995/ra_7883_1995.html",5,5,1,4
+Social,"Quinitip describes BHWs as frontline mediators for rural communities facing geographic, financial, and infrastructure barriers to formal care.","Quinitip, T. R. R. (2025). Strengthening community health workers in the Philippines through lessons from rural health access studies in Guyana and Peru [Letter to the editor]. Rural and Remote Health, 25(4), 10100. https://doi.org/10.22605/RRH10100",5,4,3,4
+Technological,"WHO says national or regional digital-health initiatives need a strategy integrating financial, organizational, human, and technological resources.","World Health Organization. (2021). Global strategy on digital health 2020-2025. https://www.who.int/publications/i/item/9789240020924",5,5,3,4
+Technological,"ADB defines Fintech for Health as integrating digital financial services with health innovations to improve care.","Asian Development Bank. (2022). Leveraging fintech to expand digital health in Indonesia, the Philippines, and Singapore: Lessons for Asia and the Pacific. https://doi.org/10.22617/TCS220194",4,4,3,3
+Technological,"Philippine eHealth policy activity covers networked care, cross-jurisdiction practice, the digital divide, and health-system integration.","Lu, J. L., & Marcelo, P. G. F. (2026). Evaluation of policy domains of eHealth and telehealth in the Philippines: A discourse on policy analysis. Acta Medica Philippina, 60(18), 106-118. https://doi.org/10.47895/amp.v60i18.6268",5,5,3,4
+Technological,"A Philippine policy review found regulatory and implementation gaps despite growing institutional support for eHealth.","Lu, J. L., & Marcelo, P. G. F. (2026). Evaluation of policy domains of eHealth and telehealth in the Philippines: A discourse on policy analysis. Acta Medica Philippina, 60(18), 106-118. https://doi.org/10.47895/amp.v60i18.6268",5,5,4,5
+Technological,"The UHC Act defines health technology assessment as multidisciplinary review of a technology's social, economic, organizational, and ethical effects.","Republic Act No. 11223. (2019). Universal Health Care Act. https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",4,4,2,3
+Economic,"The UHC Act targets quality, cost-effective services without financial hardship and prioritizes people unable to afford care.","Republic Act No. 11223. (2019). Universal Health Care Act. https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",5,5,2,5
+Economic,"The Act assigns national funding to population-based health services and requires them to be free at the point of service.","Republic Act No. 11223. (2019). Universal Health Care Act. https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",4,4,2,4
+Economic,"ADB reports that Fintech for Health can address health-care affordability, quality, and access challenges.","Asian Development Bank. (2022). Leveraging fintech to expand digital health in Indonesia, the Philippines, and Singapore: Lessons for Asia and the Pacific. https://doi.org/10.22617/TCS220194",4,5,4,4
+Economic,"ADB says Fintech for Health can help people access care and prevent health-related bankruptcy.","Asian Development Bank. (2022). Leveraging fintech to expand digital health in Indonesia, the Philippines, and Singapore: Lessons for Asia and the Pacific. https://doi.org/10.22617/TCS220194",4,5,4,4
+Economic,"The BHW Act provides hazard allowances for workers exposed to unavoidable work risks and subsistence support at isolated stations.","Republic Act No. 7883. (1995). Barangay Health Workers' Benefits and Incentives Act of 1995. https://lawphil.net/statutes/repacts/ra1995/ra_7883_1995.html",4,4,2,4
+Environmental,"World Bank projections show Philippine temperatures rising in all but the most optimistic scenarios, with more extreme-temperature days.","World Bank Group. (2022). Country climate and development report: Philippines. https://doi.org/10.1596/38280",4,5,3,4
+Environmental,"The report projects precipitation will become more variable and intense even if average rainfall changes little.","World Bank Group. (2022). Country climate and development report: Philippines. https://doi.org/10.1596/38280",4,4,4,4
+Environmental,"The report notes that high-poverty areas in the Philippines often overlap with high environmental risk.","World Bank Group. (2022). Country climate and development report: Philippines. https://doi.org/10.1596/38280",5,4,3,4
+Environmental,"The report finds flood and drought risk increases differ across Philippine hydrological regions.","World Bank Group. (2022). Country climate and development report: Philippines. https://doi.org/10.1596/38280",5,4,3,4
+Environmental,"After Typhoon Haiyan, mental-health problems persisted for many survivors beyond the immediate aftermath.","Alibudbud, R. C. (2023). Climate change and mental health in the Philippines. BJPsych International, 20(2), 44-46. https://doi.org/10.1192/bji.2022.31",3,4,4,4
+Political,"The UHC Act adopts a whole-system, whole-government, and whole-society approach to health policy development and delivery.","Republic Act No. 11223. (2019). Universal Health Care Act. https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",5,5,3,5
+Political,"The Act directs the DOH and LGUs to work toward a primary-care provider for every Filipino, coordinating care and referrals.","Republic Act No. 11223. (2019). Universal Health Care Act. https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",5,5,3,4
+Political,"The Local Government Code assigns LGUs devolved powers, responsibilities, and resources to support local self-reliance.","Republic Act No. 7160. (1991). Local Government Code of 1991. https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html",5,5,1,5
+Political,"The Code requires national agencies to consult LGUs, nongovernmental and people's organizations, and community sectors before local programs.","Republic Act No. 7160. (1991). Local Government Code of 1991. https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html",4,4,1,3
+Political,"The BHW Act recognizes workers' rights to organize and to share experience and recommend policy for community health services.","Republic Act No. 7883. (1995). Barangay Health Workers' Benefits and Incentives Act of 1995. https://lawphil.net/statutes/repacts/ra1995/ra_7883_1995.html",5,4,2,4
+Legal,"The Data Privacy Act classifies health information and current or previous health records as sensitive personal information.","Republic Act No. 10173. (2012). Data Privacy Act of 2012. https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,1,5
+Legal,"The Act generally prohibits processing sensitive personal information unless a statutory condition, such as purpose-specific consent, applies.","Republic Act No. 10173. (2012). Data Privacy Act of 2012. https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,2,5
+Legal,"It limits personal data to declared legitimate purposes, adequate non-excessive collection, and retention only as long as needed.","Republic Act No. 10173. (2012). Data Privacy Act of 2012. https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,2,5
+Legal,"Data subjects may learn about processing, access their data, correct inaccuracies, and seek blocking or removal when statutory grounds apply.","Republic Act No. 10173. (2012). Data Privacy Act of 2012. https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,2,4
+Legal,"Controllers must implement security safeguards against natural and human threats and ensure processors apply proper safeguards.","Republic Act No. 10173. (2012). Data Privacy Act of 2012. https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,3,5
+Ethical,"The Act defines consent as a freely given, specific, and informed indication of the data subject's will.","Republic Act No. 10173. (2012). Data Privacy Act of 2012. https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,1,5
+Ethical,"The Act frames privacy of communication as a fundamental human right while recognizing information flow for innovation and growth.","Republic Act No. 10173. (2012). Data Privacy Act of 2012. https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,2,5
+Ethical,"For public-health surveillance, WHO says ethical decisions must balance privacy, autonomy, equity, and the common good.","World Health Organization. (2017). WHO guidelines on ethical issues in public health surveillance. https://www.who.int/publications/i/item/9789241512657",4,4,3,4
+Ethical,"The UHC Act says care should center people's needs and well-being while respecting cultural differences, values, and beliefs.","Republic Act No. 11223. (2019). Universal Health Care Act. https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",5,4,2,4
+Ethical,"The UHC Act requires a fair and transparent assessment process to determine which health goods and services are included.","Republic Act No. 11223. (2019). Universal Health Care Act. https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",4,4,2,3
+```
