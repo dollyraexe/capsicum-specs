@@ -8,7 +8,7 @@ This deck uses the integrated Business Logic v1.1, approved Business Requirement
 
 **Tagline:** Offline-first community health records and referral support for BHWs in GIDA communities.
 
-**On-slide:** Team Fructose. Contact: **not documented - add approved contact details before presenting**.
+**On-slide:** Team Fructose. Contact: **capsicum.team@gmail.com** (provided for this deck by the project team).
 
 **Visual:** A simple Android-to-RHU handoff motif with an offline-to-sync indicator. This is a concept diagram, not a product screenshot.
 
@@ -89,7 +89,7 @@ This deck uses the integrated Business Logic v1.1, approved Business Requirement
 
 **On-slide ask:** Work with Team Fructose and a prospective barangay/RHU partner to select one workflow, agree consent and referral handoff, and define pilot measures. Test readiness with synthetic data before any real resident data is used.
 
-**Contact:** Add approved team contact details; none are documented in the approved artifacts.
+**Contact:** capsicum.team@gmail.com (provided for this deck by the project team; not listed in the approved repository artifacts).
 
 **Visual:** Four checkpoints: co-design -> approve workflow and safeguards -> test with synthetic data -> decide whether to pilot.
 
